@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="CC0-1.0"
+
+[properties]
+"connector:placeholder"=true
+
+[[mods]]
+modId="craftables"
+version="1.0.0"
+displayName="Craftables"
+authors="special serval"
+description='''Blocks, stuff, and more stuff!'''
+
+[[dependencies.craftables]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.craftables]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.craftables]]
+modId="connector"
+mandatory=true
+versionRange="*"
+ordering="NONE"
+side="BOTH"

@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "craftables",
-	"version": "${version}",
+	"version": "1.0.0",
 	"name": "Craftables",
 	"description": "Blocks, stuff, and more stuff!",
 	"authors": [
@@ -9,7 +9,7 @@
 	],
 	"contact": {
 		"homepage": "",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/speshalserval/craftables"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/craftables/icon.png",
