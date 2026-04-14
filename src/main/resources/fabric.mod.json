@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "craftables",
+	"version": "${version}",
+	"name": "Craftables",
+	"description": "Blocks, stuff, and more stuff!",
+	"authors": [
+		"special serval"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/craftables/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.specialserval.craftables.Craftables"
+		],
+		"fabric-datagen": [
+			"net.specialserval.craftables.CraftablesDataGenerator"
+		],
+		"client": [
+			"net.specialserval.craftables.CraftablesClient"
+		]
+	},
+	"mixins": [
+		"craftables.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
