@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "craftables:block/steel_block"
+    }
+  }
+}

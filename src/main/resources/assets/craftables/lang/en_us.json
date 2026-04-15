@@ -1,4 +1,6 @@
 {
+  "block.craftables.steel_block": "Block of Steel",
+
   "item.craftables.steel_nugget": "Steel Nugget",
   "item.craftables.steel_ingot": "Steel Ingot"
 }
