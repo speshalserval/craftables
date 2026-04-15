@@ -2,6 +2,7 @@ package net.specialserval.craftables;
 
 import net.fabricmc.api.ModInitializer;
 
+import net.specialserval.craftables.block.ModBlocks;
 import net.specialserval.craftables.item.ModItems;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -13,5 +14,6 @@ public class Craftables implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModItems.registerModItems();
+		ModBlocks.registerModBlocks();
 	}
 }

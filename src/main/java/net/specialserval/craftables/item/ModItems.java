@@ -10,6 +10,7 @@ import net.specialserval.craftables.Craftables;
 
 public class ModItems {
 
+    public static final Item STEEL_NUGGET = registerItem("steel_nugget", new Item(new Item.Settings()));
     public static final Item STEEL_INGOT = registerItem("steel_ingot", new Item(new Item.Settings()));
 
 
@@ -22,6 +23,7 @@ public class ModItems {
         Craftables.LOGGER.info("Registering Mod Items for " + Craftables.MOD_ID);
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS).register(fabricItemGroupEntries -> {
+            fabricItemGroupEntries.add(STEEL_NUGGET);
             fabricItemGroupEntries.add(STEEL_INGOT);
         });
     }
