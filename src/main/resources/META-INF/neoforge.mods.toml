@@ -32,3 +32,10 @@ mandatory=true
 versionRange="*"
 ordering="NONE"
 side="BOTH"
+
+[[dependencies.craftables]]
+modId="fabric_api"
+mandatory=true
+versionRange="*"
+ordering="NONE"
+side="BOTH"
